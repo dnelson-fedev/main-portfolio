@@ -416,7 +416,7 @@ Modal
 }
 
 .modal__sub-title {
-  margin: 12px 0 24px 0;
+  margin: 16px 0 24px 0;
   font-size: 14px;
 }
 
@@ -721,11 +721,20 @@ TABLETS
   .modal__half {
     width: 100%;
   }
+  .project__description {
+    left: 0;
+    padding: 8px;
+    width: 100%;
+    max-width: 768px;
+    overflow: hidden;
+    text-align: center;
+    align-items: center;
+  }
 }
 
 /* 
 
-SMALL PHONES
+PHONES
 
 */
 
@@ -742,14 +751,11 @@ SMALL PHONES
   .project__description--para {
     display: none;
   }
-  .project__description {
-    left: 0;
-    padding: 0;
-    width: 100%;
-    text-align: center;
+  .project__description--title {
+  font-size: 32px;
   }
   .project__description--sub-title {
-    margin-bottom: 8px;
+    margin-bottom: 16px;
   }
   .modal__half {
     padding: 40px;
@@ -758,4 +764,15 @@ SMALL PHONES
     bottom: 18px;
     right: 24px;
   }
+  .project:active .project__img {
+  transform: scale(1.07);
+  filter: blur(5px);
+  }
+  .project__wrapper:active .project__description{
+  opacity: 1;
+  transform: translateY(-50%);
+  }
+  .project__wrapper:active .project__wrapper--bg {
+  opacity: 0.7;
+}
 }
