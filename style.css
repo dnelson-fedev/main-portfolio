@@ -20,7 +20,7 @@ li {
 }
 
 section {
-  background-color: rgb(245, 245, 245);
+  background-color: #fff;
   transition: all 300ms ease;
 }
 
@@ -602,7 +602,7 @@ PROJECTS
 
 /* 
 
-PROJECTS
+FOOTER
 
 */
 
@@ -758,7 +758,7 @@ PHONES
     padding: 40px;
   }
   .mail__button {
-    bottom: 18px;
+    bottom: 24px;
     right: 24px;
   }
   .project:focus-within .project__img {
